@@ -23,7 +23,7 @@ Hugo Theme Salt内ののショートコードとして使えるように移行�
  &lt;/div>
  &lt;div style="margin-left: 10px;">
  &lt;h2 style="margin: 0;padding-bottom: 13px;border: none;font-size: 16px;">Hugo Pipes&lt;/h2>
- &lt;p style="margin: 0;font-size: 13px;word-break: break-word;display: -webkit-box;-webkit-box-orient: vertical;-webkit-line-clamp: 3;overflow: hidden;">Hugo Pipes is Hugo's asset processing set of functions.&lt;/p>
+ &lt;p style="margin: 0;font-size: 13px;word-break: break-word;display: -webkit-box;-webkit-box-orient: vertical;-webkit-line-clamp: 3;overflow: hidden;">Hugo Pipes is Hugo&amp;#39;s asset processing set of functions.&lt;/p>
  &lt;/div>
  &lt;/a>
 &lt;br>
